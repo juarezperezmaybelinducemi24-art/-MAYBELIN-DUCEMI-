@@ -7,8 +7,8 @@
   <style>
     body {
       font-family: Arial, Helvetica, sans-serif;
-      background-color: #e5ecd8;
-      color: #2b2d26;
+      background-color: #dce5cd;
+      color: #262922;
       margin: 0;
       padding: 25px 15px;
     }
@@ -16,15 +16,15 @@
     .contenedor {
       max-width: 850px;
       margin: 0 auto;
-      background-color: #ffffff;
-      border: 1px solid #c6d1b4;
+      background-color: #eef3e6;
+      border: 1px solid #b8c6a2;
       border-top: 6px solid #556b2f;
       padding: 25px;
     }
 
     .cuadro-nombre {
-      background-color: #f4f7ee;
-      border: 1px solid #c6d1b4;
+      background-color: #dde6cf;
+      border: 1px solid #b5c49e;
       border-left: 5px solid #556b2f;
       padding: 12px 15px;
       margin-bottom: 10px;
@@ -33,17 +33,17 @@
     .cuadro-nombre h1 {
       margin: 0;
       font-size: 23px;
-      color: #3b4a20;
+      color: #36451c;
     }
 
     .cuadro-portafolio {
-      background-color: #fafbf7;
-      border: 1px solid #d5dec7;
+      background-color: #e5ecd9;
+      border: 1px solid #c2cfa9;
       border-left: 5px solid #6b8e23;
       padding: 10px 15px;
       margin-bottom: 20px;
       font-size: 14px;
-      color: #4f5941;
+      color: #465038;
       font-weight: bold;
     }
 
@@ -51,11 +51,12 @@
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
+      background-color: #e6edd9;
     }
 
     th {
       background-color: #556b2f;
-      color: #ffffff;
+      color: #eef3e6;
       text-align: left;
       padding: 10px 12px;
       font-weight: bold;
@@ -63,37 +64,41 @@
 
     td {
       padding: 11px 12px;
-      border-bottom: 1px solid #e2e6d8;
+      border-bottom: 1px solid #c5d1b1;
       vertical-align: middle;
     }
 
-    tr:nth-child(even) {
-      background-color: #f7f9f2;
+    tr:nth-child(odd) td {
+      background-color: #e8efe0;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #dde6cf;
     }
 
     .num {
       font-weight: bold;
-      color: #556b2f;
+      color: #4c6129;
       width: 45px;
       text-align: center;
     }
 
     .titulo-act {
       font-weight: bold;
-      color: #22251d;
+      color: #20241b;
       display: block;
       margin-bottom: 3px;
     }
 
     .desc-act {
       font-size: 13px;
-      color: #5a6050;
+      color: #4f5745;
     }
 
     .boton {
       display: inline-block;
       background-color: #6b8e23;
-      color: #ffffff;
+      color: #f4f7ee;
       text-decoration: none;
       padding: 7px 14px;
       border-radius: 4px;
@@ -109,7 +114,7 @@
     footer {
       margin-top: 20px;
       font-size: 12px;
-      color: #6c7361;
+      color: #5c6352;
       text-align: right;
     }
   </style>
@@ -134,68 +139,12 @@
       </thead>
       <tbody>
         <tr>
-          <td class="num">01</td>
+          <td class="num">FM</td>
           <td>
-            <span class="titulo-act">Actividad 1: Página Inicial con Estilos</span>
-            <span class="desc-act">Primer ejercicio de estructura básica en HTML conectado a un archivo de estilos CSS.</span>
+            <span class="titulo-act">Formularios Web</span>
+            <span class="desc-act">Creación de un formulario con campos de texto, opciones de selección y botón de envío.</span>
           </td>
-          <td style="text-align:center;"><a class="boton" href="act1/index.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">03</td>
-          <td>
-            <span class="titulo-act">Actividad 3: Encabezados y Contenido</span>
-            <span class="desc-act">Uso de títulos principales, subtítulos y elementos visuales ordenados en el documento.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act%203/indexx.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">04</td>
-          <td>
-            <span class="titulo-act">Actividad 4: Texto e Imágenes</span>
-            <span class="desc-act">Acomodo de párrafos informativos acompañados de imágenes con formato sencillo.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act%204/bendiciones.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">05</td>
-          <td>
-            <span class="titulo-act">Actividad 5: Secciones de la Página</span>
-            <span class="desc-act">Separación de bloques de contenido mediante etiquetas estructurales en HTML.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act%205/index1.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">06</td>
-          <td>
-            <span class="titulo-act">Actividad 6: Diseño con CSS Externo</span>
-            <span class="desc-act">Aplicación de reglas de color, márgenes y presentación de imágenes desde CSS.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act6/indexx6.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">07</td>
-          <td>
-            <span class="titulo-act">Actividad 7: Acomodo de Elementos</span>
-            <span class="desc-act">Organización visual de cajas y ajuste de la página usando propiedades de CSS.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act7/index.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">08</td>
-          <td>
-            <span class="titulo-act">Actividad 8: Validación con JavaScript</span>
-            <span class="desc-act">Revisión básica de datos ingresados en pantalla mediante funciones de JavaScript.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act8/index.html">Abrir</a></td>
-        </tr>
-        <tr>
-          <td class="num">09</td>
-          <td>
-            <span class="titulo-act">Actividad 9: Eventos en la Página</span>
-            <span class="desc-act">Respuesta a clics y acciones del usuario para actualizar elementos con JavaScript.</span>
-          </td>
-          <td style="text-align:center;"><a class="boton" href="act9/index.html">Abrir</a></td>
+          <td style="text-align:center;"><a class="boton" href="formularios/formularios.html">Abrir</a></td>
         </tr>
         <tr>
           <td class="num">10</td>
@@ -206,12 +155,68 @@
           <td style="text-align:center;"><a class="boton" href="act10/index.html">Abrir</a></td>
         </tr>
         <tr>
-          <td class="num">FM</td>
+          <td class="num">09</td>
           <td>
-            <span class="titulo-act">Formularios Web</span>
-            <span class="desc-act">Creación de un formulario con campos de texto, opciones de selección y botón de envío.</span>
+            <span class="titulo-act">Actividad 9: Eventos en la Página</span>
+            <span class="desc-act">Respuesta a clics y acciones del usuario para actualizar elementos con JavaScript.</span>
           </td>
-          <td style="text-align:center;"><a class="boton" href="formularios/formularios.html">Abrir</a></td>
+          <td style="text-align:center;"><a class="boton" href="act9/index.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">08</td>
+          <td>
+            <span class="titulo-act">Actividad 8: Validación con JavaScript</span>
+            <span class="desc-act">Revisión básica de datos ingresados en pantalla mediante funciones de JavaScript.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act8/index.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">07</td>
+          <td>
+            <span class="titulo-act">Actividad 7: Acomodo de Elementos</span>
+            <span class="desc-act">Organización visual de cajas y ajuste de la página usando propiedades de CSS.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act7/index.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">06</td>
+          <td>
+            <span class="titulo-act">Actividad 6: Diseño con CSS Externo</span>
+            <span class="desc-act">Aplicación de reglas de color, márgenes y presentación de imágenes desde CSS.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act6/indexx6.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">05</td>
+          <td>
+            <span class="titulo-act">Actividad 5: Secciones de la Página</span>
+            <span class="desc-act">Separación de bloques de contenido mediante etiquetas estructurales en HTML.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act%205/index1.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">04</td>
+          <td>
+            <span class="titulo-act">Actividad 4: Texto e Imágenes</span>
+            <span class="desc-act">Acomodo de párrafos informativos acompañados de imágenes con formato sencillo.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act%204/bendiciones.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">03</td>
+          <td>
+            <span class="titulo-act">Actividad 3: Encabezados y Contenido</span>
+            <span class="desc-act">Uso de títulos principales, subtítulos y elementos visuales ordenados en el documento.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act%203/indexx.html">Abrir</a></td>
+        </tr>
+        <tr>
+          <td class="num">01</td>
+          <td>
+            <span class="titulo-act">Actividad 1: Página Inicial con Estilos</span>
+            <span class="desc-act">Primer ejercicio de estructura básica en HTML conectado a un archivo de estilos CSS.</span>
+          </td>
+          <td style="text-align:center;"><a class="boton" href="act1/index.html">Abrir</a></td>
         </tr>
       </tbody>
     </table>
